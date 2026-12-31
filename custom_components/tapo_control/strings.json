@@ -248,6 +248,11 @@
     }
   },
   "entity": {
+    "text": {
+      "stream_overlay_text": {
+        "name": "Stream overlay text"
+      }
+    },
     "binary_sensor": {
       "onvif_connection": {
         "name": "ONVIF connection",

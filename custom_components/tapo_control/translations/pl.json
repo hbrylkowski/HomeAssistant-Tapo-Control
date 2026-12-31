@@ -204,6 +204,11 @@
     }
   },
   "entity": {
+    "text": {
+      "stream_overlay_text": {
+        "name": "Tekst na obrazie kamery"
+      }
+    },
     "binary_sensor": {
       "onvif_connection": {
         "name": "Połączenie ONVIF"

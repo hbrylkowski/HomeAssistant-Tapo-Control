@@ -574,6 +574,7 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
             "select",
             "siren",
             "switch",
+            "text",
             "update",
         ],
     )
@@ -1153,6 +1154,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry):
                     "number",
                     "select",
                     "siren",
+                    "text",
                     "update",
                     "binary_sensor",
                     "sensor",
